@@ -1,8 +1,23 @@
 [
   {
-    "text": "States sue OpenAI, other AI firms alleging they launched dangerous technology - The Washington Post",
-    "fullText": "In sworn declarations, OpenAI employees claimed the company pushed to cut short safety tests before product releases.",
-    "link": "https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/"
+    "text": "Evidence for superconductivity above 270 K in pressurized ternary La–Sc–H - Nature",
+    "fullText": "Hexagonal LaSc2H24 exhibits superconductivity above 270 K at pressures of 195–268 GPa, with reproducible measurements demonstrating record-high critical temperatures in a hydrogen-rich compound.",
+    "link": "https://www.nature.com/articles/s41586-026-11438-y"
+  },
+  {
+    "text": "CFP to forfeit Texas Tech, send Miami to quarterfinals if ineligible QB Thomas Castellanos plays - CBS Sports",
+    "fullText": "After a meeting today, the College Football Playoff is siding with the NCAA on Castellanos' eligibility case",
+    "link": "https://www.cbssports.com/college-football/news/cfp-forfeit-texas-tech-miami-ineligible-thomas-castellanos/"
+  },
+  {
+    "text": "Justice Department breached as part of AI-powered hacking wave - CNBC",
+    "fullText": "A hacker or hackers broke into a DOJ emergency alert system as part of an AI-powered hacking wave that exploited vulnerable Microsoft systems.",
+    "link": "https://www.cnbc.com/2026/12/16/justice-department-breached-as-part-of-ai-powered-hacking-wave.html"
+  },
+  {
+    "text": "Doomed Learjet plummeted over 50,000 feet per minute in horrifying Florida crash that killed 9: NTSB - New York Post",
+    "fullText": "The report also highlighted that air traffic control warned the pilots that there was a roughly 100-mile storm looming ahead of them and that the weather on their requested route “looks pretty nast…",
+    "link": "https://nypost.com/2026/12/16/us-news/learjet-fell-over-50000-feet-per-minute-in-florida-crash-that-killed-9/"
   },
   {
     "text": "Disney’s Marvel faces its own ‘doomsday’ as some critics pan latest ‘Avengers’ - NBC News",
@@ -10,9 +25,34 @@
     "link": "https://www.nbcnews.com/pop-culture/movies/avengers-doomsday-critcs-pan-box-office-rcna615016"
   },
   {
-    "text": "Dow jumps 200 points to snap 5-day slide; S&P 500 clings to 2026 gain as tech rebounds - CNBC",
-    "fullText": "The Dow Jones Industrial Average and Nasdaq Composite lost their 2026 gains in Tuesday's trading session.",
-    "link": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"
+    "text": "Brad Pitt and Angelina Jolie's Daughter Shiloh Makes First Public Statement - Variety",
+    "fullText": "Brad Pitt and Angelina Jolie's daughter Shiloh has asked for privacy. Her first-ever public statement online comes after her parents' legal settlment.",
+    "link": "https://variety.com/2026/film/news/brad-pitt-angelina-jolie-shiloh-public-statement-privacy-1236977149/"
+  },
+  {
+    "text": "5 dead after eating anthrax-infected hippo meat, dozens hospitalized - USA Today",
+    "fullText": "Five people, including a 12-year-old girl, in Kenya died after eating meat from a hippo infected with anthrax in the coastal country, officials said.",
+    "link": "https://www.usatoday.com/story/news/world/2026/12/16/anthrax-infected-hippo-meat-kenya/93265995007/"
+  },
+  {
+    "text": "Android 17 QPR3 Beta 6 rolling out for Pixel - 9to5Google",
+    "fullText": "Following last week’s patch, Google is rolling out Android 17 QPR3 Beta 6 to Pixel devices today. Featuring the December...",
+    "link": "http://9to5google.com/2026/12/16/android-17-qpr3-beta-6-pixel/"
+  },
+  {
+    "text": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector - Yahoo Finance",
+    "fullText": "Chip stocks rallied on Wednesday after China signaled the US would cooperate with Beijing in the chip sector.",
+    "link": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html"
+  },
+  {
+    "text": "Sources - NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner - ESPN",
+    "fullText": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
+    "link": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
+  },
+  {
+    "text": "Jimmy Kimmel renews contract with ABC, months after Trump demanded his firing - CNN",
+    "fullText": "Jimmy Kimmel, one of the last men standing in late-night TV, is staying on ABC for another year.",
+    "link": "https://www.cnn.com/2026/12/16/media/abc-disney-jimmy-kimmel-contract-trump"
   },
   {
     "text": "Data shows what's driving this national health crisis - USA Today",
@@ -20,24 +60,29 @@
     "link": "https://www.usatoday.com/story/news/health/2026/12/16/childhood-vaccinations-measles-trump-cdc-data/93131454007/"
   },
   {
+    "text": "Google launches upgraded ‘Gemini Live 1’ just 14 days after its last audio model - 9to5Google",
+    "fullText": "After announcing Gemini 4 Live on Dec. 2, Google is replacing it with Gemini Live 1. There’s also Gemini Live Duplex 1...",
+    "link": "http://9to5google.com/2026/12/16/gemini-live-duplex-1/"
+  },
+  {
     "text": "Howard Lutnick will testify Thursday. He's already started answering questions - CNBC",
     "fullText": "Howard Lutnick's social media posts preview what he will say in his testimony before the Senate banking committee on Thursday at 9 a.m. ET.",
     "link": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html"
   },
   {
-    "text": "Jimmy Kimmel Renewed on ABC Through 2028, but Summer Hosts Cut - Variety",
-    "fullText": "Disney's ABC Renews Jimmy Kimmel Through 2028, But Will Cut Summer Guest Hosts",
-    "link": "https://variety.com/2026/tv/news/jimmy-kimmel-renewed-disney-abc-2028-summer-hosts-1236977112/"
+    "text": "UN chief’s farewell presser puts him on defensive over official’s antisemitism controversy - Fox News",
+    "fullText": null,
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR0hEQ0hZaFNNWmxvLXZPamtuUGgyVFlVS3k3aVFLa0VwVlJaTk9ubkZqS29TV2YxTXRDN195UEpFZ2R3alloS3JMc0pnMjM3czZ1ZzVrZEcwYWlNRmp5dVlvYWdNWUFEcG9ZcnJQWm1yVjYxLTg1ZDk1RFBTRS1GWmttWnA2QlhfTFFfZ0w2M2RyY29TajdITkg2NnlLeW1QcWJiaDlodk5SZjdidEhQVmVVeHgtQdIBuwFBVV95cUxORWJ4RWt5OFNQZEEyeVFDNE11WHFnVVQ4MUdGSGd4cmdvMnVnMW5nOUc4Mm9XTER2SXd0eERhMEdQMWxFanktdnhtSUxFVjNYejlKUVFXcWJ3SFROUzN1c05FcVRaRlRMSDhjaUN0UHQ2dXFQM05IOHZ4T3hHa3dzdDhJcFVBSUk4SXhnS1hwcndGRDJTclNnZDU3ZmUxU2NndzB0NkZpWkF0emExMDVVTnVFczNhX2U5MzJB?oc=5"
   },
   {
-    "text": "‘Trump’s new battleship? Are you kidding me?’: Dems ready attack as defense bill falls - Politico",
-    "fullText": "Democrats are expected to scrap dozens of Republican defense policy plans next year if lawmakers can’t get the bill passed soon.",
-    "link": "https://www.politico.com/news/2026/12/16/ndaa-defense-bill-democrats-plan-01215662"
+    "text": "Buccaneers excuse RB Bucky Irving from practice after social media posts; Baker Mayfield says he'll 'support Bucky no matter what' - Yahoo Sports",
+    "fullText": "Irving has posted several times on social media since Tuesday hinting at retirement.",
+    "link": "https://sports.yahoo.com/nfl/breaking-news/article/buccaneers-excuse-rb-bucky-irving-from-practice-after-social-media-posts-baker-mayfield-says-hell-support-bucky-no-matter-what-200659091.html"
   },
   {
-    "text": "Federal charges to be filed in 2 violent subway cases, including Midtown hammer attack - ABC7 New York",
-    "fullText": "Both cases appear to involve recidivists committing crimes in the subway.",
-    "link": "https://abc7ny.com/story/federal-charges-filed-violent-subway-cases-including-hammer-attack/20168985/"
+    "text": "Shrews you can use: First new land mammal discovered in U.S. in decades - The Washington Post",
+    "fullText": "The miipuvuchi shrew, a furry insect-eater, measures about three inches long and weighs less than a nickel.",
+    "link": "https://www.washingtonpost.com/nation/2026/12/16/shrews-you-can-use-first-new-land-mammal-discovered-us-decades/"
   },
   {
     "text": "NC child dies from flu complications as respiratory illnesses rise - WRAL",
@@ -45,48 +90,8 @@
     "link": "https://www.wral.com/lifestyles/health/first-pediatric-flu-death-of-the-season-december-2026/"
   },
   {
-    "text": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death - BBC",
-    "fullText": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
-    "link": "https://www.bbc.com/news/articles/c8wy599yl94no"
-  },
-  {
-    "text": "OpenAI’s Skydive hailed as new breakthrough in consumer AI - Financial Times",
-    "fullText": "Early users praise voice-activated tool to control computers, but also raise questions about privacy and token requirements",
-    "link": "https://www.ft.com/content/0f622af3-811c-43b8-98d8-1443c6174a9e?syn-25a6b1a6\\\\u003d1"
-  },
-  {
-    "text": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken - CNBC",
-    "fullText": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
-    "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html"
-  },
-  {
-    "text": "Apple Scales Back Vision Pro Sales, Raising Doubts About Headset’s Future - Bloomberg.com",
-    "fullText": "Apple Inc. is scaling back sales of its $3,699 Vision Pro headset less than three years after its debut, marking a retreat from a product the company once hoped would rival the iPhone in importance.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/apple-vision-pro-headset-out-of-stock-at-99-of-apple-stores-for-online-pickup"
-  },
-  {
-    "text": "At least two peacekeepers killed as Israeli fire hits UN post in Syria - Al Jazeera",
-    "fullText": "Israeli military says an artillery shell “inadvertently” struck the UN facility in southern Syria.",
-    "link": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
-  },
-  {
-    "text": "Los Altos murder-suicide leaves 26-year-old daughter to bury her parents, sister - San Francisco Chronicle",
-    "fullText": "The surviving daughter of a Los Altos family killed in a murder-suicide has been identified as Krithika Rao, 26.",
-    "link": "https://www.sfchronicle.com/bayarea/article/los-altos-krithika-rao-22584018.php"
-  },
-  {
-    "text": "Predicting full 14-team NFL playoff field heading into Week 15: Bills earn AFC's top seed, Bears win NFC North - CBS Sports",
-    "fullText": "With four weeks remaining in the regular season, our computer model projects all 14 playoff teams, every postseason matchup and the winner of Super Bowl LXI",
-    "link": "https://www.cbssports.com/nfl/news/predicting-full-14-team-nfl-playoff-field-bills-afc-nfc/"
-  },
-  {
-    "text": "Ohio State's Jeremiah Smith named The Sporting News All-American, one step closer to unanimous status - 247Sports",
-    "fullText": null,
-    "link": "https://247sports.com/college/ohio-state/article/ohio-state-football-jeremiah-smith-named-the-sporting-news-all-american-one-step-closer-to-unanimous-status-294471536/"
-  },
-  {
-    "text": "Sources: Texas Tech could forfeit CFP game if ineligible QB Castellanos plays - ESPN",
-    "fullText": "Leaders of the College Football Playoff are strongly considering requiring Texas Tech to forfeit its first-round game at Miami on Saturday if the Red Raiders decide to play QB Thomas Castellanos while he is ruled ineligible by the NCAA, per sources.",
-    "link": "https://www.espn.com/college-football/story/_/id/50800050/sources-texas-tech-forfeit-cfp-game-ineligible-castellanos-plays"
+    "text": "Federal charges announced in two violent NYC subway attacks as officials vow to crack down on repeat offenders - CNN",
+    "fullText": "Federal prosecutors and investigators rolled out a new initiative targeting repeat violent crime offenders in New York City’s subway system on Wednesday, as they announced charges against two men with prior felony convictions who are accused of subway attacks…",
+    "link": "https://www.cnn.com/2026/12/16/us/nyc-subway-attacks-federal-charges"
   }
 ]
