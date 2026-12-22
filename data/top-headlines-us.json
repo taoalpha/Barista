@@ -1,92 +1,87 @@
 [
   {
-    "text": "NFL news, live updates: Jaguars, Panthers clinch their divisions; Drake London, Carnell Tate, Bijan Robinson exit with injuries in Week 15 - Yahoo Sports",
-    "fullText": "Follow along with the latest NFL news coming out of Week 15.",
-    "link": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-16-131528276.html"
+    "text": "OpenAI stops experiment after AIs start planning a wedding and writing poetry - Mashable",
+    "fullText": "At least they did not resort to pottery.",
+    "link": "https://mashable.com/tech/openai-ai-agent-wedding-poetry"
   },
   {
-    "text": "Stock Market Today: Dow rises 300 points, S&P 500 and Nasdaq set to climb for 4th day; Anthropic slumps after joining key tech index: live updates - MarketWatch",
+    "text": "Trump boosts child investment accounts as parental sign-ups lag - NBC News",
+    "fullText": "President Donald Trump on Monday urged parents to sign up their children for Trump Accounts as SpaceX shares are now being added to the investment funds.",
+    "link": "https://www.nbcnews.com/politics/trump-administration/trump-boosts-child-investment-accounts-parental-sign-ups-lag-rcna615796"
+  },
+  {
+    "text": "'Tripledemic' of 3 surging viruses may complicate the holidays - USA Today",
+    "fullText": "Three viruses are surging across the country this holiday season in what is sometimes called a \"tripledemic.\"",
+    "link": "https://www.usatoday.com/story/news/health/2026/12/21/flu-covid-rsv-tripledemic-holidays/93300886007/"
+  },
+  {
+    "text": "Frankie Valli's cause of death revealed - USA Today",
+    "fullText": "A cause of death has been released for Four Seasons singer Frankie Valli, who died after a recent hospitalization in Los Angeles.",
+    "link": "https://www.usatoday.com/story/entertainment/music/2026/12/21/frankie-valli-cause-of-death-four-seasons/93336009007/"
+  },
+  {
+    "text": "Man who killed 10 Black people at Buffalo market is convicted of hate crimes, could get death sentence - PBS",
+    "fullText": "The same jury that returned a guilty verdict on more than 20 charges will return to U.S. District Court early next year to decide whether Payton Gendron, 23, will receive a death sentence.",
+    "link": "https://www.pbs.org/newshour/nation/man-who-killed-10-black-people-at-buffalo-market-is-convicted-of-hate-crimes-could-get-death-sentence"
+  },
+  {
+    "text": "The lawsuits are starting. When could we see more Epstein files? - NPR",
+    "fullText": "Congress overrode Trump's veto to enact a second Epstein transparency law. That doesn't necessarily mean the Justice Department will disclose more Epstein files soon.",
+    "link": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files"
+  },
+  {
+    "text": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury - ESPN",
+    "fullText": "The Steelers will start Will Howard at quarterback on Sunday against the Panthers, coach Mike McCarthy announced Monday.",
+    "link": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured"
+  },
+  {
+    "text": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees - Yahoo Finance",
+    "fullText": "Nvidia CEO Jensen Huang sent a letter to employees ahead of the holidays, acknowledging his mistakes and saying he's 'all in' on the company.",
+    "link": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-apologizes-again-says-hes-all-in-with-year-end-message-to-employees-200618536.html"
+  },
+  {
+    "text": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills - TechCrunch",
+    "fullText": "Pricing will remain the same for both models.",
+    "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+  },
+  {
+    "text": "Private companies will land astronauts on the Moon. But who’s calling the shots? - Ars Technica",
+    "fullText": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
+    "link": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/"
+  },
+  {
+    "text": "NFL Week 15 Sunday aftermath: Don't overlook surging Panthers; who wants to win AFC North? - NFL.com",
+    "fullText": "Kevin Patra breaks down the key storylines from Sunday's Week 15 action, including another eye-opening performance from the Panthers. Plus, does anybody want to win the spiraling AFC North? And how do the Broncos keep doing this?",
+    "link": "https://www.nfl.com/news/nfl-week-15-sunday-aftermath-don-t-overlook-surging-panthers-who-wants-to-win-afc-north"
+  },
+  {
+    "text": "Minnesota Gov.-elect Klobuchar names Democratic US Rep. Kelly Morrison to replace her in the Senate - AP News",
+    "fullText": "Minnesota Gov.-elect Amy Klobuchar says she'll appoint Democratic congresswoman Kelly Morrison to replace her in the U.S. Senate. Morrison would hold the post until a November special election determines who'll finish the remaining three years of Klobuchar’s …",
+    "link": "https://apnews.com/article/senate-klobuchar-morrison-4b46baf00e89d047188cf4fd82796270"
+  },
+  {
+    "text": "JD Vance Gets Brutally Mogged - The Bulwark",
+    "fullText": "Erika Kirk’s TPUSA was supposed to be a safe space. Oops.",
+    "link": "https://www.thebulwark.com/p/jd-vance-gets-brutally-mogged-tpusa-amfest-mcentee"
+  },
+  {
+    "text": "Ex-Olympian arrested at Reflecting Pool prepares to sue Trump administration - The Washington Post",
+    "fullText": "Lawyers for David Hearn allege in a claim that investigators knew their client was innocent but falsely arrested him in the face of political pressure.",
+    "link": "https://www.washingtonpost.com/dc-md-va/2026/12/21/david-hearn-attorneys-file-federal-tort-claims-act-claim-after-reflecting-pool-arrest/"
+  },
+  {
+    "text": "Theater Chains Celebrate As “Dunesday” Combo Shatters Weekend Records - Deadline",
+    "fullText": "Chains from AMC, Rega and Imax on down were exuberant at the one-two opening punch of 'Avengers: Doomsday' and 'Dune: Part Three'.",
+    "link": "http://deadline.com/2026/12/theater-chains-celebrate-dunesday-weekend-records-1237255645/"
+  },
+  {
+    "text": "What to know about MERS cases in China after 1st cases reported in more than a decade - ABC News - Breaking News, Latest News and Videos",
     "fullText": null,
-    "link": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-cybersecurity-stocks-openai-ai-agents-rogue"
+    "link": "https://abcnews.com/Health/mers-cases-china-after-1st-cases-reported-decade/story?id\\\\u003d139088934"
   },
   {
-    "text": "Capital One makes a $993 million bet it can change how Americans buy cars - Yahoo Finance",
-    "fullText": "Credit card giant Capital One is making a nearly $1 billion bet that it will change how Americans shop and finance cars, saying Monday it has agreed to acqui...",
-    "link": "https://finance.yahoo.com/markets/stocks/article/capital-one-makes-a-993-million-bet-it-can-change-how-americans-buy-cars-150358360.html"
-  },
-  {
-    "text": "How hostility toward Vance is affecting the GOP’s debates - The Washington Post",
-    "fullText": "The vice president’s detractors are increasingly arguing against him in bad faith, his allies and even some of his critics say.",
-    "link": "https://www.washingtonpost.com/politics/2026/12/21/how-vance-derangement-syndrome-is-affecting-gops-debates/"
-  },
-  {
-    "text": "Inside Trump’s rush to invest billions of taxpayer dollars in private companies - The Washington Post",
-    "fullText": "As top aides who came from Wall Street push the unconventional strategy, eight of the 42 firms in the Post analysis have ties to current or former administration  officials, advisers or their family members.",
-    "link": "https://www.washingtonpost.com/technology/2026/12/21/inside-trumps-rush-invest-billions-taxpayer-dollars-private-companies/"
-  },
-  {
-    "text": "Heavy Pacific Northwest snow snarls Christmas travel, knocks out power for hundreds of thousands - AP News",
-    "fullText": "Heavy rain and snow in the Pacific Northwest brought travel to a standstill at Seattle's airport and caused more than 500,000 power outages. Passengers on an Alaska Airlines flight were stranded on the tarmac for hours Sunday. And more severe weather is forec…",
-    "link": "https://apnews.com/article/weather-snow-rain-christmas-travel-seattle-885be61e6c0e074468f9e9383ce9c439"
-  },
-  {
-    "text": "OpenAI to Offer Select Customers Access to Powerful Unreleased AI Models - Bloomberg.com",
-    "fullText": "OpenAI is letting a select group of companies and research organizations use its powerful unreleased artificial intelligence models as part of a new program designed to deliver its most capable technology to certain customers as quickly as possible.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models"
-  },
-  {
-    "text": "Senate balks at some Trump nominees, confirming dozens of others - Fox News",
-    "fullText": "The Senate blocked Donald Trump's picks for the FTC and Colombia ambassadorship after GOP defections, while confirming Brian Johnson to lead the CFPB.",
-    "link": "https://www.foxnews.com/politics/senate-balks-some-trump-nominees-confirming-dozens-others"
-  },
-  {
-    "text": "'The Real Housewives of Potomac' Star Robyn's Husband Files For Divorce - TMZ",
-    "fullText": "\"The Real Housewives of Potomac\" stars Robyn and Juan Dixon have had lots of ups and downs in their long relationship — and now the two are headed back to divorce court, TMZ has confirmed.",
-    "link": "https://www.tmz.com/2026/12/21/rhop-stars-robyn-and-juan-dixon-divorce-again/"
-  },
-  {
-    "text": "‘Completely macabre’: Greenland reveals it prepared for Trump to kidnap the PM - POLITICO.eu",
-    "fullText": "“When we look back in 10 years, I hope we think it’s completely absurd,” Prime Minister Jens-Frederik Nielsen said about the annexation row.",
-    "link": "https://www.politico.eu/article/greenland-jens-frederik-nielsen-donald-trump-kidnap/"
-  },
-  {
-    "text": "OpenAI’s Skydive ‘gives great demo’ on iPhone and Mac, as Steve might have said - 9to5Mac",
-    "fullText": "OpenAI’s Skydive appears to give an incredible new way to turn your Mac or iPhone into a remarkably intelligent agent....",
-    "link": "https://9to5mac.com/2026/12/21/openais-skydive-gives-great-demo-on-iphone-and-mac-as-steve-might-have-said/"
-  },
-  {
-    "text": "Detroit Lions grades vs. Vikings: Meet you at the quarterback - MLive.com",
-    "fullText": null,
-    "link": "https://www.mlive.com/lions/2026/12/detroit-lions-grades-vs-vikings-meet-you-at-the-quarterback.html"
-  },
-  {
-    "text": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92 - AP News",
-    "fullText": "Frankie Valli, the high-pitched frontman of the Four Seasons who branded such rock ’n’ roll standards as “Sherry” and “Big Girls Don’t Cry” with his piercing falsetto and remained a popular entertainer for decades after, has died. He was 92. Valli died Sunday…",
-    "link": "https://apnews.com/article/frankie-valli-four-seasons-obit-244894932d3d7a257e99e58f7b7415e8"
-  },
-  {
-    "text": "YouTube TV says that Multiview support is ending on more devices - 9to5Google",
-    "fullText": "YouTube TV’s Multiview feature is one of its biggest selling points, but you might not be able to use it...",
-    "link": "http://9to5google.com/2026/12/21/youtube-tv-multiview-january-2027-ending-older-devices/"
-  },
-  {
-    "text": "Hochul endorses AOC and Frankie Valli dies: Morning Rundown - NBC News",
-    "fullText": "New York Gov. Kathy Hochul endorses AOC for Senate. Frankie Valli dies at 92. And Democratic lawmakers praise Timothée Chalamet’s AI comments.",
-    "link": "https://www.nbcnews.com/news/us-news/hochul-endorses-aoc-frankie-valli-dies-morning-rundown-rcna615575"
-  },
-  {
-    "text": "Actor Lance Henriksen, star of ‘Millennium’ and ‘Aliens,’ dies at 86 - AP News",
-    "fullText": "Renowned actor Lance Henriksen has died at 86. His wife, Jane Henriksen, told The Associated Press on Monday that he died on Thursday in Washington State. A family friend, Joseph Maddrey, wrote an obituary titled “Not Bad for a Human.” Maddrey said Henriksen …",
-    "link": "https://apnews.com/article/obit-lance-henriksen-dead-terminator-aliens-96060ef51a419e57e4de773aa76499e0"
-  },
-  {
-    "text": "Millions face Christmas travel chaos as powerful snow storms, hail and tornadoes sweep the U.S. - NBC News",
-    "fullText": "Powerful snowstorm systems are set to bring heavy rain, tornadoes and hail as they move into the Northeast and parts of the West, forecasters said Monday, warning of major disruptions for millions traveling over the holiday period.",
-    "link": "https://www.nbcnews.com/weather/winter-weather/christmas-travel-chaos-powerful-snow-storms-hail-tornadoes-rcna615751"
-  },
-  {
-    "text": "Netanyahu’s strategy: Turn violent protests into a path back to power - Al Jazeera",
-    "fullText": "As violence continues, analysts say Netanyahu seeks to vilify Arab alliance and topple Eisenkot.",
-    "link": "https://www.aljazeera.com/news/2026/12/21/netanyahus-strategy-turn-violent-protests-into-a-path-back-to-power"
+    "text": "Google releases Antigravity app on Android and iPhone - 9to5Google",
+    "fullText": "Following the Googlebook launch in October, Google Antigravity is now available on Android and iOS.",
+    "link": "http://9to5google.com/2026/12/21/google-antigravity-android-iphone/"
   }
 ]
