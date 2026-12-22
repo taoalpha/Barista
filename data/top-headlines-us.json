@@ -1,13 +1,43 @@
 [
   {
-    "text": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding - CNBC",
-    "fullText": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
-    "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html"
+    "text": "Sunday Night Football: Lions defense bullies Kirk Cousins, Detroit beats Minnesota 27-24 - NBC Sports",
+    "fullText": "Detroit sacked Cousins seven times and got a pick-six, moving to 11-3 on the season.",
+    "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-lions-defense-bullies-kirk-cousins-detroit-beats-minnesota-27-24"
   },
   {
-    "text": "Steelers players air frustrations with game planning and culture after tying Ravens - Pittsburgh Post-Gazette",
-    "fullText": "",
-    "link": "https://www.post-gazette.com/sports/steelers/jaylen-warren-culture-mike-mccarthy-FCQRKJOXANHKJPG5Y6PWCOA3VM/"
+    "text": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92 - AP News",
+    "fullText": "Frankie Valli, the high-pitched frontman of the Four Seasons who branded such rock ’n’ roll standards as “Sherry” and “Big Girls Don’t Cry” with his piercing falsetto and remained a popular entertainer for decades after, has died. He was 92. Valli died Sunday…",
+    "link": "https://apnews.com/article/frankie-valli-four-seasons-obit-244894932d3d7a257e99e58f7b7415e8"
+  },
+  {
+    "text": "APOD: 2026 December 21 - NGC 1365: The Great Barred Spiral Galaxy - NASA Science (.gov)",
+    "fullText": null,
+    "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/"
+  },
+  {
+    "text": "‘The Gilded Age’ Finale: Showrunners Julian Fellowes and Sonja Warfield on Why They Chose to Tackle Racism and Unwed Pregnancy Amid Excitement of Statue of Liberty’s Arrival in Season 4 - The Hollywood Reporter",
+    "fullText": "Fellowes and Warfield share why they chose to address unwed pregnancy with Marian and Larry, Agnes and Ada’s sibling dynamic, interracial dating, and the Statue of Liberty’s New York City arrival, among other topics in the fourth season of HBO's hit drama, wh…",
+    "link": "http://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-season-4-finale-showrunners-interview-1236781169/"
+  },
+  {
+    "text": "Malaysia's Barisan Nasional coalition withdraws support for prime minister - CNBC",
+    "fullText": "Malaysia's Barisan Nasional coalition will withdraw all its ministers from the government after losing confidence in Prime Minister Anwar Ibrahim.",
+    "link": "https://www.cnbc.com/2026/12/21/malaysia-barisan-nasional-coalition-withdraws-support.html"
+  },
+  {
+    "text": "Live: Thousands without power in Seattle as cancellations continue at Sea-Tac - The Seattle Times",
+    "fullText": "As a snowstorm rolled through the Puget Sound region Sunday afternoon, dozens of flights at Sea-Tac were canceled and dozens more were delayed.",
+    "link": "https://www.seattletimes.com/seattle-news/weather/seattle-snowstorm-sea-tac-cancels-flights-snarling-holiday-travel/"
+  },
+  {
+    "text": "New Mike McCarthy Rumors Reveal Steelers Players' Reaction to Coaching in Tie in Ravens Rivalry Game - Bleacher Report",
+    "fullText": null,
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQS2pYc0hObDctNHltcF8yYkI3dUlUWlVvRUdlYnBNTVBmSENyUlljLXMyOHVWaWlRRUxadjRVN3A3U3dVZGFoSnZTZ1Vtc3VqTHFhZ296eUc4WHNyUk1fanQwTXNDc3lscDM4VHM4WXk4bFZ0TW9aMzJUNEZIQnJVekhpZ1g2Sk51R3lHUTUzWnlONHNfOTFQY2tfR3JjQVNVVVk4bjBpcGdHUGgwYm5WZ2hjNlh2eTFqb0R5aWZteDFBbGhTQnhmNkJVX3RxZWRE?oc=5"
+  },
+  {
+    "text": "US braces for storm that could bring Christmas travel disruption - BBC",
+    "fullText": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+    "link": "https://www.bbc.com/news/articles/cq6228l377mdo"
   },
   {
     "text": "NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent - AP News",
@@ -15,9 +45,14 @@
     "link": "https://apnews.com/article/new-york-pregnant-patients-b1062283ed0534ae464c76c139d74a30"
   },
   {
-    "text": "Bo Nix delivers again late in fourth quarter, Broncos beat Raiders 31-30 - NBC Sports",
-    "fullText": "Nix threw a go-ahead touchdown pass with 40 seconds left on the clock to give Denver its 11th win of the season.",
-    "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bo-nix-delivers-again-late-in-fourth-quarter-broncos-beat-raiders-31-30"
+    "text": "Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap - Bloomberg.com",
+    "fullText": "Asian stocks rose, following Friday’s rally on Wall Street, as positive news about artificial intelligence projects last week boosted sentiment. Investors largely shrugged off new US legislation aimed at curbing China’s access to AI technology.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates"
+  },
+  {
+    "text": "In India, astrology apps have overtaken dating apps, with a boost from AI - TechCrunch",
+    "fullText": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+    "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
   },
   {
     "text": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense - AP News",
@@ -25,68 +60,18 @@
     "link": "https://apnews.com/article/satya-nadella-microsoft-ai-criticism-44c3bf347f455001c8d15725333e6984"
   },
   {
-    "text": "NFL Week 15 grades for every team: Bengals fail badly against Panthers, Steelers struggle in ugly tie with - CBS Sports",
-    "fullText": "The Panthers clinched the NFC South with a stunning blowout of the Bengals, while the Jaguars and Bills also secured division titles in Week 15",
-    "link": "https://www.cbssports.com/nfl/news/nfl-week-15-grades-2026-bengals-panthers-steelers/"
+    "text": "Vance hecklers at Turning Point were coordinated by Nick Fuentes: Report - The Hill",
+    "fullText": "White nationalist figure Nick Fuentes was behind some hecklers who went after Vice President Vance during a Turning Point USA event in Phoenix, Ariz., over the weekend, according to a new report. Vance confronted the hecklers while giving remarks about the mi…",
+    "link": "https://thehill.com/homenews/administration/6293781-fuentes-backed-vance-hecklers/"
   },
   {
-    "text": "Turning Point USA responds after Vance heckled at AmericaFest, strips 19 adults of hotel rooms - Fox News",
-    "fullText": "Turning Point USA confirmed it removed 19 adults from AmericaFest and paid hotel rooms after protesters disrupted JD Vance's speech in Phoenix.",
-    "link": "https://www.foxnews.com/politics/turning-point-usa-responds-after-vance-heckled-americafest-strips-19-adults-hotel-rooms"
+    "text": "China confirms first MERS cases since 2015, with one death - CNN",
+    "fullText": "China confirms first MERS cases since 2015, with one death",
+    "link": "https://www.cnn.com/2026/12/20/health/mers-china-initial-death"
   },
   {
     "text": "NCAA won its biggest fight in years with passage of 'Protect College Sports Act.' Now comes the hard part — and the potential fallout - Yahoo Sports",
     "fullText": "The history of the NCAA is one of self-destructive decisions not just repeating themselves but growing in ignominy. Now here comes the latest one: Two of Ame...",
     "link": "https://sports.yahoo.com/college-football/article/ncaa-won-its-biggest-fight-in-years-with-passage-of-protect-college-sports-act-now-comes-the-hard-part--and-the-potential-fallout-223110111.html"
-  },
-  {
-    "text": "Israel: Gadi Eisenkot 'won't surrender' after violent far-right protests called by Netanyahu - DW.com",
-    "fullText": "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of current PM Gadi Eisenkot. The new PM says he \"will not surrender\" to violence.",
-    "link": "https://www.dw.com/en/israel-eisenkot-wont-surrender-after-violent-far-right-protests/a-80267265"
-  },
-  {
-    "text": "‘Avengers: Doomsday’: All The Box Office Records Broken & Milestones - Deadline",
-    "fullText": "A list of all the records Disney/Marvel's 'Avengers: Doomsday' broke at the box office and other milestones.",
-    "link": "http://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/"
-  },
-  {
-    "text": "‘Real Housewives of Beverly Hills’ star suffers three-story fall during honeymoon - NBC News",
-    "fullText": "“The Real Housewives of Beverly Hills” star Bozoma Saint John-Watson asked her followers for their prayers after sharing that she suffered “devastating” injuries on her honeymoon with her new husband, Keely Watson.",
-    "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/real-housewives-beverly-hills-star-suffers-fall-honeymoon-rcna615668"
-  },
-  {
-    "text": "Epic Games Set to Ban AI Training on Its Products in Ironic Twist - Polygon.com",
-    "fullText": "Epic Games has adopted an AI-focused model but doesn't want its products to be used to help train the technology.",
-    "link": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training/"
-  },
-  {
-    "text": "Local New York governments sue Trump over Lake Ontario name change - Al Jazeera",
-    "fullText": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
-    "link": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change"
-  },
-  {
-    "text": "Christmas week storm begins in West with feet of snow possible as 35+ states brace for impacts - FOX Weather",
-    "fullText": "A sprawling Christmas week storm is getting underway in the Pacific Northwest, where up to 3 feet of snow could pile up in parts of Washington’s Cascades and make travel nearly impossible through some mountain passes.",
-    "link": "https://www.foxweather.com/weather-news/christmas-week-storm-west-feet-snow-states-brace-impacts"
-  },
-  {
-    "text": "Timothée Chalamet’s Anti-AI ‘SNL’ Speech Praised by Elizabeth Warren, Chuck Schumer and More: He Is ‘100% Correct’ - Variety",
-    "fullText": "Elizabeth Warren and Chuck Schumer praised Timothée Chalamet’s plea against AI.",
-    "link": "https://variety.com/2026/tv/news/timothee-chalamets-ai-snl-speech-praised-elizabeth-warren-1236980724/"
-  },
-  {
-    "text": "Sanders says he has ‘no apologies’ after not passing annual defense bill - The Hill",
-    "fullText": "Sen. Bernie Sanders (I-Vt.) on Sunday said he would not apologize for voting against the annual defense bill following the Senate’s failure to pass the legislation after Democrats and the White House failed to agree on language concerning President Trump’s au…",
-    "link": "https://thehill.com/homenews/senate/6293324-sanders-no-apology-ndaa-vote/"
-  },
-  {
-    "text": "The underrated pleasures of an internet radio - TechCrunch",
-    "fullText": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
-    "link": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/"
-  },
-  {
-    "text": "No Conceivable Legal Basis: White House Targeting of Somali Refugees - Just Security",
-    "fullText": "Legal expert analyzes Rubio's announced plan for mass deportation of Somali refugees.",
-    "link": "https://www.justsecurity.org/179988/rubio-somali-mass-deportation-law/"
   }
 ]
